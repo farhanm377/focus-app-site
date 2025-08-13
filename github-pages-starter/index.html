@@ -1,0 +1,99 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{APP_NAME}} — Fast, Focused Planning</title>
+<meta name="description" content="{{APP_NAME}} is a fast, minimal calendar & day planner for iOS.">
+<meta property="og:title" content="{{APP_NAME}}">
+<meta property="og:description" content="A fast, minimal calendar & day planner for iOS.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/og-image.png">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/icon.png">
+<link rel="stylesheet" href="assets/css/styles.css">
+
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <div style="display:flex;align-items:center;gap:10px">
+          <img src="assets/img/icon.png" alt="App icon" width="28" height="28" style="border-radius:6px;border:1px solid var(--border)">
+          <a href="./"><strong>{{APP_NAME}}</strong></a>
+          <span class="badge">iOS</span>
+        </div>
+        <div style="display:flex;gap:14px">
+          <a href="privacy.html">Privacy</a>
+          <a href="support.html">Support</a>
+          <a href="terms.html">Terms</a>
+          <a href="{{APP_STORE_URL}}" class="btn">App Store</a>
+        </div>
+      </nav>
+
+      <section class="hero">
+        <div>
+          <div class="kicker">Built for speed</div>
+          <h1>{{APP_NAME}}</h1>
+          <p>{{APP_TAGLINE}}</p>
+          <div class="buttons">
+            <a href="{{APP_STORE_URL}}" class="btn">Get the app</a>
+            <a href="#features" class="btn ghost">See features</a>
+          </div>
+          <p class="small">Made by {{DEVELOPER_NAME}} · <a href="{{GITHUB_URL}}">GitHub</a> · <a href="{{LINKEDIN_URL}}">LinkedIn</a></p>
+          <div class="notice">
+            <strong>Screen Time API disclosure:</strong> {{APP_NAME}} requests access to Apple’s Screen Time APIs to enable focus features (e.g., app locking during sessions and usage insights). We do not sell data. See our <a href="privacy.html">Privacy Policy</a> for details.
+          </div>
+        </div>
+        <div>
+          <img src="assets/img/hero.png" alt="App screenshot">
+        </div>
+      </section>
+
+      <section id="features" style="margin-top:30px">
+        <h2>Why you’ll like it</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Type to plan</h3>
+            <p>Create events by typing natural phrases like “maths 10–11” or “gym at 6”.</p>
+          </div>
+          <div class="card">
+            <h3>One screen</h3>
+            <p>No menus, no dropdowns. Everything you need is on one clean view.</p>
+          </div>
+          <div class="card">
+            <h3>Focus mode</h3>
+            <p>Optional app locking and gentle usage nudges using Apple’s Screen Time APIs.</p>
+          </div>
+          <div class="card">
+            <h3>Private by design</h3>
+            <p>Events stay on your device unless you choose to sync via iCloud. Screen Time data never leaves your device except as explained in our policy.</p>
+          </div>
+        </div>
+      </section>
+
+      <section style="margin-top:30px">
+        <h2>FAQ</h2>
+        <div class="card">
+          <h3>Why do you request the Screen Time entitlement?</h3>
+          <p>It enables features like app locking during a focus session and time-use insights. Without this entitlement, those features wouldn’t work.</p>
+          <h3>What data do you collect?</h3>
+          <p>By default, nothing personally identifying. See the <a href="privacy.html">Privacy Policy</a> for a complete breakdown.</p>
+          <h3>How do I contact support?</h3>
+          <p>Email <a href="mailto:{{SUPPORT_EMAIL}}">{{SUPPORT_EMAIL}}</a> or open a ticket on <a href="{{GITHUB_URL}}/issues">GitHub</a>.</p>
+        </div>
+      </section>
+
+      <footer>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+          <div>© <span id="y"></span> {{DEVELOPER_NAME}}</div>
+          <div class="small">
+            <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+  </body>
+</html>
